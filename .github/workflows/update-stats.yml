@@ -17,7 +17,19 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Refresh cards on stats branch
+      - name: Generate cards from GitHub
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+          STATS_USERNAME: sudeepgtm777
+        run: |
+          set -euo pipefail
+          if [ -z "${GH_TOKEN}" ]; then
+            echo "STATS_TOKEN secret is required so private contributions can be counted." >&2
+            exit 1
+          fi
+          python3 .github/scripts/generate_stats.py --out /tmp/stats-cards
+
+      - name: Publish cards to stats branch
         run: |
           set -euo pipefail
           git config user.name "sudeepgtm777"
@@ -31,13 +43,11 @@ jobs:
             git rm -rf --ignore-unmatch .
           fi
 
-          curl -fsSL -o github-stats.svg \
-            "https://github-readme-stats-alpha-flame.vercel.app/api?username=sudeepgtm777&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&border_radius=12&hide_rank=true&hide=contribs"
+          cp /tmp/stats-cards/github-stats.svg github-stats.svg
+          cp /tmp/stats-cards/github-langs.svg github-langs.svg
+          cp /tmp/stats-cards/github-streak.svg github-streak.svg
 
-          curl -fsSL -o github-langs.svg \
-            "https://github-readme-stats-alpha-flame.vercel.app/api/top-langs/?username=sudeepgtm777&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8"
-
-          for file in github-stats.svg github-langs.svg; do
+          for file in github-stats.svg github-langs.svg github-streak.svg; do
             if ! grep -q '<svg' "$file"; then
               echo "Expected SVG in $file" >&2
               head -c 200 "$file" >&2
@@ -45,9 +55,9 @@ jobs:
             fi
           done
 
-          git add github-stats.svg github-langs.svg
+          git add github-stats.svg github-langs.svg github-streak.svg
           if git diff --staged --quiet; then
-            echo "Stats cards are unchanged"
+            echo "Cards already match the latest GitHub data, including private contributions."
             exit 0
           fi
           git commit -m "chore: refresh GitHub stats cards"
