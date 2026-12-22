@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 195" width="830" height="195" role="img" aria-label="GitHub contribution streak">
+  <style>
+    .big { font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+    .label { font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+    .date { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9b1d6; }
+    .fire { fill: #fb923c; }
+    .ring { fill: none; stroke: #70a5fd; stroke-width: 6; }
+  </style>
+  <rect x="0.5" y="0.5" width="829" height="194" rx="12" fill="#1a1b27" />
+  <line x1="276.67" y1="28" x2="276.67" y2="170" stroke="#e4e2e2" stroke-opacity="0.25" />
+  <line x1="553.33" y1="28" x2="553.33" y2="170" stroke="#e4e2e2" stroke-opacity="0.25" />
+
+  <text class="big" x="138.33" y="80" text-anchor="middle">3,294</text>
+  <text class="label" x="138.33" y="116" text-anchor="middle">Total Contributions</text>
+  <text class="date" x="138.33" y="148" text-anchor="middle">Aug 15, 2023 - Present</text>
+
+  <circle class="ring" cx="415" cy="86" r="36" />
+  <path class="fire" d="M415 34c3 6 2 9-1 12 6-1 10 3 10 9 0 7-6 13-13 13s-13-6-13-13c0-6 4-10 8-14 1 4 3 6 5 6 2-4 2-8 4-13z" />
+  <text class="big" x="415" y="96" text-anchor="middle">3</text>
+  <text class="label" x="415" y="142" text-anchor="middle">Current Streak</text>
+  <text class="date" x="415" y="164" text-anchor="middle">Dec 20 - Dec 22, 2026</text>
+
+  <text class="big" x="691.67" y="80" text-anchor="middle">44</text>
+  <text class="label" x="691.67" y="116" text-anchor="middle">Longest Streak</text>
+  <text class="date" x="691.67" y="148" text-anchor="middle">May 30 - Jul 12, 2024</text>
+</svg>
