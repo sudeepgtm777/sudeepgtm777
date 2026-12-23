@@ -10,26 +10,26 @@
     <clipPath id="lang-bar"><rect x="0" y="0" width="250" height="8" rx="5" /></clipPath>
     <g clip-path="url(#lang-bar)">
       <rect x="0" y="0" width="250" height="8" fill="#2a2e3f" />
-      <rect x="0.00" y="0" width="178.79" height="8" fill="#3178c6" /><rect x="178.79" y="0" width="27.69" height="8" fill="#4F5D95" /><rect x="206.47" y="0" width="20.42" height="8" fill="#f1e05a" /><rect x="226.89" y="0" width="12.61" height="8" fill="#e34c26" /><rect x="239.50" y="0" width="6.44" height="8" fill="#663399" /><rect x="245.94" y="0" width="1.37" height="8" fill="#f7523f" /><rect x="247.32" y="0" width="0.86" height="8" fill="#3572A5" /><rect x="248.18" y="0" width="0.47" height="8" fill="#a86454" />
+      <rect x="0.00" y="0" width="178.80" height="8" fill="#3178c6" /><rect x="178.80" y="0" width="27.68" height="8" fill="#4F5D95" /><rect x="206.49" y="0" width="20.41" height="8" fill="#f1e05a" /><rect x="226.90" y="0" width="12.61" height="8" fill="#e34c26" /><rect x="239.50" y="0" width="6.44" height="8" fill="#663399" /><rect x="245.94" y="0" width="1.37" height="8" fill="#f7523f" /><rect x="247.32" y="0" width="0.86" height="8" fill="#3572A5" /><rect x="248.18" y="0" width="0.47" height="8" fill="#a86454" />
     </g>
     <g transform="translate(0, 25)">
       
       <g transform="translate(0, 0)">
         <g class="stagger" style="animation-delay: 450ms">
           <circle cx="5" cy="6" r="5" fill="#3178c6" />
-          <text class="lang-name" x="15" y="10">TypeScript 71.51%</text>
+          <text class="lang-name" x="15" y="10">TypeScript 71.52%</text>
         </g>
       </g>
       <g transform="translate(0, 25)">
         <g class="stagger" style="animation-delay: 600ms">
           <circle cx="5" cy="6" r="5" fill="#4F5D95" />
-          <text class="lang-name" x="15" y="10">PHP 11.08%</text>
+          <text class="lang-name" x="15" y="10">PHP 11.07%</text>
         </g>
       </g>
       <g transform="translate(0, 50)">
         <g class="stagger" style="animation-delay: 750ms">
           <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-          <text class="lang-name" x="15" y="10">JavaScript 8.17%</text>
+          <text class="lang-name" x="15" y="10">JavaScript 8.16%</text>
         </g>
       </g>
       <g transform="translate(0, 75)">
