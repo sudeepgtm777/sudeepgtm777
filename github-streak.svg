@@ -16,9 +16,9 @@
 
   <circle class="ring" cx="415" cy="86" r="36" />
   <path class="fire" d="M415 34c3 6 2 9-1 12 6-1 10 3 10 9 0 7-6 13-13 13s-13-6-13-13c0-6 4-10 8-14 1 4 3 6 5 6 2-4 2-8 4-13z" />
-  <text class="big" x="415" y="96" text-anchor="middle">4</text>
+  <text class="big" x="415" y="96" text-anchor="middle">0</text>
   <text class="label" x="415" y="142" text-anchor="middle">Current Streak</text>
-  <text class="date" x="415" y="164" text-anchor="middle">Dec 20 - Dec 23, 2026</text>
+  <text class="date" x="415" y="164" text-anchor="middle">No current streak</text>
 
   <text class="big" x="691.67" y="80" text-anchor="middle">44</text>
   <text class="label" x="691.67" y="116" text-anchor="middle">Longest Streak</text>
