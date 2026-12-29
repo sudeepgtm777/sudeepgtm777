@@ -10,14 +10,14 @@
     <clipPath id="lang-bar"><rect x="0" y="0" width="250" height="8" rx="5" /></clipPath>
     <g clip-path="url(#lang-bar)">
       <rect x="0" y="0" width="250" height="8" fill="#2a2e3f" />
-      <rect x="0.00" y="0" width="179.76" height="8" fill="#3178c6" /><rect x="179.76" y="0" width="27.64" height="8" fill="#4F5D95" /><rect x="207.40" y="0" width="19.80" height="8" fill="#f1e05a" /><rect x="227.20" y="0" width="12.59" height="8" fill="#e34c26" /><rect x="239.78" y="0" width="6.41" height="8" fill="#663399" /><rect x="246.19" y="0" width="1.37" height="8" fill="#f7523f" /><rect x="247.56" y="0" width="0.86" height="8" fill="#3572A5" /><rect x="248.42" y="0" width="0.44" height="8" fill="#89e051" />
+      <rect x="0.00" y="0" width="179.80" height="8" fill="#3178c6" /><rect x="179.80" y="0" width="27.62" height="8" fill="#4F5D95" /><rect x="207.42" y="0" width="19.79" height="8" fill="#f1e05a" /><rect x="227.21" y="0" width="12.58" height="8" fill="#e34c26" /><rect x="239.79" y="0" width="6.41" height="8" fill="#663399" /><rect x="246.19" y="0" width="1.37" height="8" fill="#f7523f" /><rect x="247.56" y="0" width="0.86" height="8" fill="#3572A5" /><rect x="248.42" y="0" width="0.44" height="8" fill="#89e051" />
     </g>
     <g transform="translate(0, 25)">
       
       <g transform="translate(0, 0)">
         <g class="stagger" style="animation-delay: 450ms">
           <circle cx="5" cy="6" r="5" fill="#3178c6" />
-          <text class="lang-name" x="15" y="10">TypeScript 71.91%</text>
+          <text class="lang-name" x="15" y="10">TypeScript 71.92%</text>
         </g>
       </g>
       <g transform="translate(0, 25)">
@@ -29,7 +29,7 @@
       <g transform="translate(0, 50)">
         <g class="stagger" style="animation-delay: 750ms">
           <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-          <text class="lang-name" x="15" y="10">JavaScript 7.92%</text>
+          <text class="lang-name" x="15" y="10">JavaScript 7.91%</text>
         </g>
       </g>
       <g transform="translate(0, 75)">
