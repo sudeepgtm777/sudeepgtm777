@@ -10,44 +10,44 @@
     <clipPath id="lang-bar"><rect x="0" y="0" width="250" height="8" rx="5" /></clipPath>
     <g clip-path="url(#lang-bar)">
       <rect x="0" y="0" width="250" height="8" fill="#2a2e3f" />
-      <rect x="0.00" y="0" width="180.05" height="8" fill="#3178c6" /><rect x="180.05" y="0" width="27.57" height="8" fill="#4F5D95" /><rect x="207.62" y="0" width="19.69" height="8" fill="#f1e05a" /><rect x="227.31" y="0" width="12.52" height="8" fill="#e34c26" /><rect x="239.82" y="0" width="6.39" height="8" fill="#663399" /><rect x="246.21" y="0" width="1.36" height="8" fill="#f7523f" /><rect x="247.57" y="0" width="0.86" height="8" fill="#3572A5" /><rect x="248.43" y="0" width="0.44" height="8" fill="#89e051" />
+      <rect x="0.00" y="0" width="180.68" height="8" fill="#3178c6" /><rect x="180.68" y="0" width="27.32" height="8" fill="#4F5D95" /><rect x="208.00" y="0" width="19.51" height="8" fill="#f1e05a" /><rect x="227.51" y="0" width="12.40" height="8" fill="#e34c26" /><rect x="239.91" y="0" width="6.33" height="8" fill="#663399" /><rect x="246.25" y="0" width="1.35" height="8" fill="#f7523f" /><rect x="247.60" y="0" width="0.85" height="8" fill="#3572A5" /><rect x="248.45" y="0" width="0.44" height="8" fill="#89e051" />
     </g>
     <g transform="translate(0, 25)">
       
       <g transform="translate(0, 0)">
         <g class="stagger" style="animation-delay: 450ms">
           <circle cx="5" cy="6" r="5" fill="#3178c6" />
-          <text class="lang-name" x="15" y="10">TypeScript 72.02%</text>
+          <text class="lang-name" x="15" y="10">TypeScript 72.27%</text>
         </g>
       </g>
       <g transform="translate(0, 25)">
         <g class="stagger" style="animation-delay: 600ms">
           <circle cx="5" cy="6" r="5" fill="#4F5D95" />
-          <text class="lang-name" x="15" y="10">PHP 11.03%</text>
+          <text class="lang-name" x="15" y="10">PHP 10.93%</text>
         </g>
       </g>
       <g transform="translate(0, 50)">
         <g class="stagger" style="animation-delay: 750ms">
           <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-          <text class="lang-name" x="15" y="10">JavaScript 7.88%</text>
+          <text class="lang-name" x="15" y="10">JavaScript 7.81%</text>
         </g>
       </g>
       <g transform="translate(0, 75)">
         <g class="stagger" style="animation-delay: 900ms">
           <circle cx="5" cy="6" r="5" fill="#e34c26" />
-          <text class="lang-name" x="15" y="10">HTML 5.01%</text>
+          <text class="lang-name" x="15" y="10">HTML 4.96%</text>
         </g>
       </g>
       <g transform="translate(150, 0)">
         <g class="stagger" style="animation-delay: 450ms">
           <circle cx="5" cy="6" r="5" fill="#663399" />
-          <text class="lang-name" x="15" y="10">CSS 2.56%</text>
+          <text class="lang-name" x="15" y="10">CSS 2.53%</text>
         </g>
       </g>
       <g transform="translate(150, 25)">
         <g class="stagger" style="animation-delay: 600ms">
           <circle cx="5" cy="6" r="5" fill="#f7523f" />
-          <text class="lang-name" x="15" y="10">Blade 0.55%</text>
+          <text class="lang-name" x="15" y="10">Blade 0.54%</text>
         </g>
       </g>
       <g transform="translate(150, 50)">
